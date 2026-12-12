@@ -92,7 +92,7 @@ Some of the projects I'm working on, with a few nearing completion:
 
 <a name="profile-terminus"></a>
 
-According to Sam Altman ([allegedly](https://teapawt.net/callanxai/status/2129324833616085240)), the future of AI [orchestration](https://www.anthropic.com/engineering/building-effective-agents) lies in [loops](https://x.com/steipete/status/2078277297791189132) and [graphs](https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph). So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+According to Sam Altman ([allegedly](https://teapawt.net/callanxai/status/2129324833616085240)), the future of AI [orchestration](https://www.anthropic.com/research/building-effective-agents#:~:text=In%20the%20orchestrator%2Dworkers%20workflow%2C%20a%20central%20LLM%20dynamically%20breaks%20down%20tasks) lies in [loops](https://x.com/steipete/status/2078277297791189132) and [graphs](https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph#:~:text=A%20graph%20gives%20you%20a%20concrete%20way%20to%20define%20the%20workflow%20an%20agent%20follows.). So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
 
