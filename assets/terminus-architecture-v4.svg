@@ -281,13 +281,16 @@
 <text x="535.25" y="812" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Confidence · ranking</text>
 <text x="535.25" y="838" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Q&amp;A · UI navigation</text>
 <text x="3384.17" y="926.22" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Ravel</text>
+<text x="3818.17" y="926.22" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Ravel: Potentially free · large account batches">★</text>
 <text x="3388.38" y="968.94" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Free-tier LLM access</text>
 <text x="3388.24" y="999.49" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Adapters · capabilities</text>
 <text x="3388.24" y="1027" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Billing estimates · session streaming</text>
 <text x="2974.66" y="1262.44" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Morty - Project 1</text>
+<text x="3328.66" y="1262.44" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty - Project 1: Potentially free · large account batches">★</text>
 <text x="2974.66" y="1332.65" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Track the work batch</text>
 <text x="2974.66" y="1303.65" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Coordinate sessions</text>
 <text x="3874.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Morty - Project 2</text>
+<text x="4228.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty - Project 2: Potentially free · large account batches">★</text>
 <text x="3874.09" y="1303.83" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Coordinate sessions</text>
 <text x="3874.09" y="1332.83" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Track the work batch</text>
 <text x="2829.17" y="1453.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#172333">Task 1</text>
@@ -329,12 +332,14 @@
 <text x="3922.17" y="1897" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#63567B">Code · branches · history</text>
 <text x="3922.17" y="1932" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#63567B">Batch pull requests</text>
 <text x="3454.17" y="1857.28" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Morty · consolidation</text>
+<text x="3763.17" y="1857.28" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty · consolidation: Potentially free · large account batches">★</text>
 <text x="3449.17" y="1901.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Reconcile work</text>
 <text x="3449.17" y="1927.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Detect gaps</text>
 <text x="3479.17" y="2089.16" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172333">Final deliverable</text>
 <text x="3479.17" y="2128.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Product · patch · fix</text>
 <text x="3479.17" y="2157.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Feature · integration</text>
 <text x="3458.34" y="1176.36" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Rick</text>
+<text x="3742.34" y="1176.36" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#D9A100" text-anchor="end" aria-label="Rick: API / local / inference">★</text>
 <text x="3458.34" y="1215.63" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Assisted execution</text>
 <text x="3458.34" y="1244.63" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Relay for targeted tasks</text>
 <text x="2279.17" y="1985.1" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">YATTA</text>
@@ -375,6 +380,7 @@
 <text x="1925.17" y="569.13" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#D9A100">★</text>
 <text x="2520.17" y="1979.13" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#D9A100">★</text>
 <text x="2279.17" y="1729.13" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Prism</text>
+<text x="2548.17" y="1729.13" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Prism: Potentially free · large account batches">★</text>
 <text x="2279.17" y="1763.49" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">OSINT investigation</text>
 <text x="2279.17" y="1790.55" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Pivots · leads · correlation</text>
 <text x="2909.17" y="707.25" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Chroma</text>
