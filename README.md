@@ -79,7 +79,11 @@ Some of the projects I'm working on, with a few nearing completion:
 | **REDACTED** | Market intelligence · Web3 | Market intelligence platform tracking token mindshare, sentiment shifts, and emerging narratives across social platforms and financial news. |
 | **📈 YATTA** | Trading · Automation | Modular trading research toolkit for market analysis, strategy evaluation, backtesting and risk-aware automation. Under development. |
 
-Here's the bigger picture: **Terminus**, the modular ecosystem architecture I'm building to bring these projects together, aiming to connect research, intelligence, data collection, knowledge management, and AI orchestration.
+According to Sam Altman, the future of AI orchestration lies in loops and graphs. So I started building **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+
+The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
+
+Rather than building isolated products, the ambition is to create an ecosystem where every new vertical can leverage existing capabilities and contribute new ones in return. Progress in one domain becomes a foundation for innovation in another.
 
 <p align="center">
   <img src="assets/terminus-architecture-v4.svg" alt="Terminus modular ecosystem architecture" width="100%" />
