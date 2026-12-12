@@ -92,7 +92,7 @@ Some of the projects I'm working on, with a few nearing completion:
 
 <a name="profile-terminus"></a>
 
-According to Sam Altman, the future of AI orchestration lies in loops and graphs. So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+Inspired by Sam Altman's [vision of personal AI agents working continuously](https://www.youtube.com/watch?v=F_7M4Hc-usM&t=2445s), I'm currently working on **Terminus**, a modular ecosystem built around loops and graphs, designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
 
