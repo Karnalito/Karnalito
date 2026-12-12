@@ -8,6 +8,8 @@
   I build software for <strong>OSINT investigations</strong>, <strong>cybersecurity</strong>, <strong>AI agents</strong>, and <strong>web data collection</strong>.
 </p>
 
+Building **Terminus**, a modular software ecosystem connecting intelligence, knowledge graphs, recursive research and AI agents through continuous feedback loops; turning information into knowledge, knowledge into decisions, and decisions into action.
+
 <p><strong>About</strong></p>
 
 Cybersecurity graduate with three years of experience working on Active Directory security, log analysis, risk assessments and Powershell tooling.
