@@ -82,7 +82,7 @@ Some of the projects I'm working on, with a few nearing completion:
 Here's the bigger picture: **Terminus**, the modular ecosystem architecture I'm building to bring these projects together, aiming to connect research, intelligence, data collection, knowledge management, and AI orchestration.
 
 <p align="center">
-  <img src="assets/terminus-architecture-labels-20261212.svg" alt="Terminus modular ecosystem architecture" width="100%" />
+  <img src="assets/terminus-architecture-v4.svg" alt="Terminus modular ecosystem architecture" width="100%" />
 </p>
 
 <p><strong>🛠 Tech stack</strong></p>
