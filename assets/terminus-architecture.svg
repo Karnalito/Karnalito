@@ -189,32 +189,32 @@
 <text x="254.17" y="965.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Sources</text>
 <text x="254.17" y="999.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Web · réseaux · APIs</text>
 <text x="624.17" y="965.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Falcon</text>
-<text x="624.17" y="999.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Collecte agressive</text>
-<text x="624.17" y="1028.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Capture · extraction</text>
+<text x="624.17" y="999.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Web acquisition engine</text>
+<text x="624.17" y="1028.46" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Capture · extraction · normalization</text>
 <text x="1004.17" y="460.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Axone</text>
 <text x="1004.17" y="494.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Mémoire personnelle</text>
 <text x="1004.17" y="523.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Retrouver · contextualiser</text>
 <text x="1004.17" y="715.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Synapse</text>
-<text x="1004.17" y="748.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Construire les connaissances</text>
-<text x="1004.17" y="778.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Entités · relations · graphes</text>
+<text x="1004.17" y="748.49" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Knowledge graph infrastructure</text>
+<text x="1004.17" y="778.46" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Entities · relationships · retrieval</text>
 <text x="1004.17" y="970.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Courrier</text>
 <text x="1004.17" y="1004.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Préservation des contenus</text>
 <text x="1004.17" y="1033.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Multiplateforme</text>
 <text x="1004.17" y="1235.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Citadel</text>
-<text x="1004.17" y="1269.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Cataloguer les datasets</text>
-<text x="1004.17" y="1297.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Métadonnées · droits d’accès</text>
+<text x="1004.17" y="1269.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Shared data governance</text>
+<text x="1004.17" y="1297.49" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Catalog · provenance · access control</text>
 <text x="1429.17" y="1235.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Magellan</text>
 <text x="1429.17" y="1269.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Explorer les graphes</text>
 <text x="1429.17" y="1298.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Visualiser · naviguer</text>
 <text x="1664.17" y="575.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Oculus</text>
-<text x="1664.17" y="609.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Qualifier · dédupliquer · prioriser</text>
-<text x="1664.17" y="640.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Orienter · preuves · impact</text>
+<text x="1664.17" y="609.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Contextual intelligence engine</text>
+<text x="1664.17" y="640.46" font-size="13" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Qualification · prioritization · redistribution</text>
 <text x="2279.17" y="455.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Bipper</text>
-<text x="2279.17" y="489.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Veille cyber</text>
-<text x="2279.17" y="516.52" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Vulnérabilités · exploits · alertes</text>
+<text x="2279.17" y="489.46" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Cyber intelligence workspace</text>
+<text x="2279.17" y="516.52" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Threat watch · alerts · briefings</text>
 <text x="2279.17" y="965.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Meridian</text>
-<text x="2279.17" y="999.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Recherche récursive</text>
-<text x="2279.17" y="1024.58" font-size="14" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Alternatives · benchmarks · saturation</text>
+<text x="2279.17" y="999.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Recursive research engine</text>
+<text x="2279.17" y="1024.58" font-size="14" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Discovery · expansion · saturation</text>
 <text x="2279.17" y="710.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Portfolio</text>
 <text x="2279.17" y="744.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Registre des projets</text>
 <text x="2279.17" y="773.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Validation · priorités</text>
@@ -224,8 +224,8 @@
 <text x="2279.17" y="1509.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Prospection B2B</text>
 <text x="2279.17" y="1538.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Entreprises · opportunités</text>
 <text x="2279.17" y="2495.1" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Catalyst</text>
-<text x="2279.17" y="2529.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Recherche d'emploi</text>
-<text x="2279.17" y="2558.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Matching · candidatures</text>
+<text x="2279.17" y="2529.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Career intelligence platform</text>
+<text x="2279.17" y="2558.46" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Discovery · fit · applications</text>
 <text x="487.17" y="1079.52" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#4F6075">Acquérir</text>
 <text x="902.17" y="861.52" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#4F6075">Archiver</text>
 <text x="1155.17" y="865.52" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#4F6075">Comprendre</text>
@@ -258,7 +258,8 @@
 <text x="3497.34" y="1515.62" font-size="13.366317712061322" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Présence · conflits</text>
 <text x="3497.34" y="1532.33" font-size="13.366317712061322" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Handoffs · alertes</text>
 <text x="4139.17" y="936.16" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172333">Blink</text>
-<text x="4139.17" y="981.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Account Factory</text>
+<text x="4139.17" y="981.46" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Identity workflow engine</text>
+<text x="4139.17" y="1005.46" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Provisioning · verification · lifecycle</text>
 <text x="4437.02" y="1953.95" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172333">Nexus</text>
 <text x="4437.02" y="1993.25" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Modems 4G/5G · Android ADB</text>
 <text x="4437.02" y="2022.25" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Rotation IP</text>
@@ -333,7 +334,8 @@
 <text x="149.17" y="444.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#E69A35">000</text>
 <text x="219.17" y="445.34" font-size="22" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">OPÉRATEUR</text>
 <text x="3361.17" y="442.19" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Alfred</text>
-<text x="3361.17" y="472.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Stratégie · routage · budgets</text>
+<text x="3361.17" y="472.49" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">AI orchestration control plane</text>
+<text x="3361.17" y="492.49" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Routing · budgets · missions</text>
 <text x="3361.17" y="520.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#184E3D">Cockpit</text>
 <text x="3361.17" y="550.46" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#295D4C">Odysseus · T3 Code · Antigravity</text>
 <text x="3361.17" y="571.7" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#295D4C">Gandalf · Paperclip · Hermes</text>
@@ -362,6 +364,6 @@
 <text x="2279.17" y="1763.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#425364">Investigation OSINT</text>
 <text x="2279.17" y="1790.55" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#5C6A75">Pivots · pistes · recoupements</text>
 <text x="2909.17" y="707.25" font-size="25" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Chroma</text>
-<text x="2909.17" y="750.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Création · édition média</text>
-<text x="2909.17" y="779.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Image · vidéo · audio · 3D</text>
+<text x="2909.17" y="750.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Creative production studio</text>
+<text x="2909.17" y="779.49" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Image · video · audio · 3D</text>
 </svg>
