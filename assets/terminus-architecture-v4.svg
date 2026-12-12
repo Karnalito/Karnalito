@@ -174,9 +174,9 @@
 <rect x="2256.17" y="1683" width="310" height="130" rx="13" fill="#FFF1DF" stroke="#D9913C" stroke-width="2" filter="url(#shadow)"/>
 <rect x="2891.17" y="668" width="305" height="160" rx="13" fill="#E6F0FF" stroke="#487DD0" stroke-width="2" filter="url(#shadow)"/>
 <text x="4396.88" y="127.64" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">INFRA</text>
-<g id="execution-star-legend" aria-label="Gold star: API or local execution. Blue star: potentially free access requiring large account batches.">
+<g id="execution-star-legend" aria-label="Gold star: API, local execution or inference. Blue star: potentially free access requiring large account batches.">
   <text x="4356.88" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="750" fill="#D9A100">★</text>
-  <text x="4396.88" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">API / local</text>
+  <text x="4396.88" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">API / local / inference</text>
   <text x="4356.88" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="750" fill="#4A7BC7">★</text>
   <text x="4396.88" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">Potentially free · large account batches</text>
 </g>
