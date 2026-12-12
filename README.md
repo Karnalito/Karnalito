@@ -35,14 +35,14 @@ Here is a selection of what I'm building.
     </td>
     <td width="50%" valign="top">
       <p><strong>🦅 Falcon</strong></p>
-      <p>Web data acquisition engine built for the hostile web. Orchestrates collection across websites, APIs, and Git sources, combining modular connectors, adaptive browser strategies, distributed workers, and structured extraction pipelines.</p>
+      <p>Modular web acquisition engine for hostile environments, combining adaptive browser strategies, capture, extraction, normalization and distributed collection workflows.</p>
       <p><code>Stealth browsers</code> · <code>Fingerprint spoofing</code><br /><code>WAF evasion</code> · <code>Worker fleets</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>🤖 Alfred</strong></p>
-      <p>Control plane for multiple AI coding harnesses. Connects agent runtimes and model providers, handles account and model routing, manages budgets, and tracks execution across projects.</p>
+      <p>AI engineering control plane for model routing, budget management, mission tracking and multi-agent execution oversight.</p>
       <p><code>Agent harnesses</code> · <code>Model routing</code><br /><code>Mission control</code> · <code>Budget telemetry</code></p>
     </td>
     <td width="50%" valign="top">
@@ -63,21 +63,21 @@ Some of the projects I'm working on, with a few nearing completion:
 | **🏛️ Apex** | Prospecting | Prospecting and business intelligence platform designed to identify, qualify, and track commercial opportunities across French private and public markets. Combines company intelligence, public procurement data, explainable opportunity scoring, and evidence-based lead qualification. |
 | **🧬 Ravel** | LLM access · APIs | Turns free-tier LLM services and web chat interfaces into programmable backends. Brings provider adapters, streaming, and conversations together through a common API. |
 | **🔭 Meridian** | Research · Discovery | Recursive research engine that uncovers overlooked sources, explores connected topics, deduplicates findings, and maps research landscapes until saturation. |
-| **🎞️ Panorama** | Content intelligence · Trends | Content intelligence hub that brings together creators, topics, formats, and emerging trends across platforms to map niches and support content discovery. |
+| **🎞️ Panorama** | Content intelligence · Trends | Content intelligence hub for mapping creators, formats, topics and emerging trends across digital ecosystems. |
 | **🧠 Synapse** | Knowledge graphs · Semantic search | Semantic knowledge engine connecting raw data into entities, relationships, embeddings, knowledge graphs, and reusable search context. |
-| **🗂️ Axone** | Content memory | Personal content memory that preserves saved posts, articles, and media across platforms, enriches the collection, and makes it searchable without manual filing. |
-| **🧩 Gandalf** | Agent collaboration | Shared collaboration layer for coding agents. Tracks agent presence, overlapping file changes, activity replay, and handoffs across concurrent coding sessions. Complements Alfred's harness routing without taking over task scheduling. |
+| **🗂️ Axone** | Content memory | Personal content memory that preserves, enriches and reconnects saved posts, articles and media into a searchable knowledge base. |
+| **🧩 Gandalf** | Agent collaboration | Collaboration layer for concurrent coding agents, handling shared context, conflict awareness, activity replay and handoffs. |
 | **📶 Nexus** | Mobile proxies · Go | Mobile proxy gateway using ADB-connected Android phones, USB 4G/5G modems, or both. Centralizes device management, cellular routes, IP rotation, connection health, and bandwidth accounting. |
 | **🪪 Blink** | Account factory | Account factory for creating online accounts in batches. Handles provider-specific registrations, identity profiles, verification steps, account inventories, and lifecycle tracking. |
-| **🍳 Gusto** | Food · Optimization | Meal planner using food budgets, nutrition goals, taste preferences, and pantry stock to generate weekly menus, recipes, and optimized grocery lists. |
+| **🍳 Gusto** | Food · Optimization | Meal planner using food budgets, nutrition goals, taste preferences, and pantry stock to generate weekly menus, recipes, and optimized grocery lists, supporting nutrition-aware household decision-making. |
 | **🌱 Kaizen** | Productivity | Bringing together habit tracking, daily routines, learning, and wellbeing in one app. |
-| **📡 Bipper** | Security watch | Security monitoring dashboard tracking vulnerabilities, exploits, proof-of-concepts, research tools, and threat news from RSS feeds, specialist publications, and online communities. |
+| **📡 Bipper** | Security watch | Cyber intelligence workspace aggregating vulnerabilities, exploits, research signals and threat reporting into an actionable watch desk. |
 | **🧪 CanvaC2** | Red Team | C2 framework, as the name suggests. Turns collaboration platforms into discreet command channels for session control, task dispatch, and operational telemetry. |
 | **📚 Rubicon** | Investigations | Research platform for public affairs, controversial events, and historical cases. Organizes sources, compares conflicting claims, and reconstructs evidence through timelines, maps, and graphs. |
 | **🎨 Chroma** | Creative tools | Tools for generating, editing, and processing images, video, audio, and 3D assets. Connects AI models, editing utilities, and repeatable production workflows. |
 | **🎮 Persifleur** | Game development | Game development and reverse engineering laboratory. Studies game mechanics, engines, and system behavior to build original features, modding tools, and reusable components. |
 | **REDACTED** | Market intelligence · Web3 | Market intelligence platform tracking token mindshare, sentiment shifts, and emerging narratives across social platforms and financial news. |
-| **📈 YATTA** | Trading · Automation | Yet Another Trading Toolkit Agent — modular tooling for market research, strategy backtesting, risk controls, and broker/exchange workflow automation. Under development; no live-trading or performance claims. |
+| **📈 YATTA** | Trading · Automation | Modular trading research toolkit for market analysis, strategy evaluation, backtesting and risk-aware automation. Under development. |
 
 Here's the bigger picture: **Terminus**, the modular ecosystem architecture I'm building to bring these projects together, aiming to connect research, intelligence, data collection, knowledge management, and AI orchestration.
 
