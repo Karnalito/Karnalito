@@ -79,7 +79,7 @@ Some of the projects I'm working on, with a few nearing completion:
 | **REDACTED** | Market intelligence · Web3 | Market intelligence platform tracking token mindshare, sentiment shifts, and emerging narratives across social platforms and financial news. |
 | **📈 YATTA** | Trading · Automation | Modular trading research toolkit for market analysis, strategy evaluation, backtesting and risk-aware automation. Under development. |
 
-According to Sam Altman, the future of AI orchestration lies in loops and graphs. So I started building **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+According to Sam Altman, the future of AI orchestration lies in loops and graphs. So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
 
