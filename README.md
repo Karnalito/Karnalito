@@ -5,11 +5,20 @@
 </p>
 
 <p align="center">
+  <a href="#profile-terminus">Terminus</a> &nbsp;·&nbsp;
+  <a href="#profile-about">About</a> &nbsp;·&nbsp;
+  <a href="#profile-featured">Featured projects</a> &nbsp;·&nbsp;
+  <a href="#profile-workbench">Workbench</a> &nbsp;·&nbsp;
+  <a href="#profile-tech-stack">Tech stack</a>
+</p>
+
+<p align="center">
   I build software for <strong>OSINT investigations</strong>, <strong>cybersecurity</strong>, <strong>AI agents</strong>, and <strong>web data collection</strong>.
 </p>
 
-Building **Terminus**, a modular software ecosystem connecting intelligence, knowledge graphs, recursive research and AI agents through continuous feedback loops; turning information into knowledge, knowledge into decisions, and decisions into action.
+Building [Terminus](#profile-terminus), a modular software ecosystem connecting intelligence, knowledge graphs, recursive research and AI agents through continuous feedback loops; turning information into knowledge, knowledge into decisions, and decisions into action.
 
+<a name="profile-about"></a>
 <p><strong>About</strong></p>
 
 Cybersecurity graduate with three years of experience working on Active Directory security, log analysis, risk assessments and Powershell tooling.
@@ -22,6 +31,7 @@ My personal projects include web scraping, online influence mapping, investigati
 
 🌍 Based in France.
 
+<a name="profile-featured"></a>
 <p><strong>Featured projects</strong></p>
 
 Here is a selection of what I'm building.
@@ -53,6 +63,7 @@ Here is a selection of what I'm building.
   </tr>
 </table>
 
+<a name="profile-workbench"></a>
 <p><strong>More projects from the workbench</strong></p>
 
 Some of the projects I'm working on, with a few nearing completion:
@@ -79,6 +90,8 @@ Some of the projects I'm working on, with a few nearing completion:
 | **REDACTED** | Market intelligence · Web3 | Market intelligence platform tracking token mindshare, sentiment shifts, and emerging narratives across social platforms and financial news. |
 | **📈 YATTA** | Trading · Automation | Modular trading research toolkit for market analysis, strategy evaluation, backtesting and risk-aware automation. Under development. |
 
+<a name="profile-terminus"></a>
+
 According to Sam Altman, the future of AI orchestration lies in loops and graphs. So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
@@ -89,6 +102,7 @@ Rather than building isolated products, the ambition is to create an ecosystem w
   <img src="assets/terminus-architecture-v4.svg" alt="Terminus modular ecosystem architecture" width="100%" />
 </p>
 
+<a name="profile-tech-stack"></a>
 <p><strong>🛠 Tech stack</strong></p>
 
 **Languages**
