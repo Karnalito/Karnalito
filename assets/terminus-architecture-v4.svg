@@ -9,6 +9,15 @@
 <rect width="4842" height="3370" fill="url(#bg)"/>
 <rect x="0" y="0" width="4842" height="9" fill="#d9913c"/>
 <rect x="0" y="3363" width="4842" height="7" fill="#dce4ed"/>
+<g id="ravel-stack-outline" fill="none" stroke="#7195be" stroke-width="3" stroke-opacity="0.76" stroke-dasharray="11 8" stroke-linejoin="round" stroke-linecap="round" pointer-events="none">
+  <title>Ravel stack — Ravel, Rick and Morty workers</title>
+  <path d="M3345 871 H3857 V1091 L4267 1198 V1374 H2936 V1198 L3345 1091 Z"/>
+  <rect x="3412" y="1799" width="388" height="178" rx="22"/>
+</g>
+<g id="ravel-stack-legend" pointer-events="none">
+  <line x1="2942" y1="1080" x2="2990" y2="1080" stroke="#7195be" stroke-width="3" stroke-opacity="0.76" stroke-dasharray="11 8" stroke-linecap="round"/>
+  <text x="3004" y="1087" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#52749a">Ravel execution pipeline</text>
+</g>
 <polyline points="2126.17,473 2126.17,2513" fill="none" stroke="#A3B1BC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"   />
 <polyline points="231.17,317 741.17,317" fill="none" stroke="#E2E7EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"   />
 <polyline points="981.17,317 1681.17,317" fill="none" stroke="#E2E7EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"   />
@@ -289,8 +298,8 @@
 <text x="3328.66" y="1262.44" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty - Project 1: Potentially free · large account batches">★</text>
 <text x="2974.66" y="1332.65" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Track the work batch</text>
 <text x="2974.66" y="1303.65" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Coordinate sessions</text>
-<text x="3874.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Morty - Project 2</text>
-<text x="4228.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty - Project 2: Potentially free · large account batches">★</text>
+<text x="3874.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Morty - Task</text>
+<text x="4228.09" y="1262.62" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#4A7BC7" text-anchor="end" aria-label="Morty - Task: Potentially free · large account batches">★</text>
 <text x="3874.09" y="1303.83" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Coordinate sessions</text>
 <text x="3874.09" y="1332.83" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Track the work batch</text>
 <text x="2829.17" y="1453.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#172333">Task 1</text>
