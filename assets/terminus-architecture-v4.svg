@@ -14,10 +14,6 @@
   <path d="M3345 871 H3857 V1091 L4267 1198 V1374 H2936 V1198 L3345 1091 Z"/>
   <rect x="3412" y="1799" width="388" height="178" rx="22"/>
 </g>
-<g id="ravel-stack-legend" pointer-events="none">
-  <line x1="2942" y1="1080" x2="2990" y2="1080" stroke="#7195be" stroke-width="3" stroke-opacity="0.76" stroke-dasharray="11 8" stroke-linecap="round"/>
-  <text x="3004" y="1087" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="650" fill="#52749a">Ravel execution pipeline</text>
-</g>
 <polyline points="2126.17,473 2126.17,2513" fill="none" stroke="#A3B1BC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"   />
 <polyline points="231.17,317 741.17,317" fill="none" stroke="#E2E7EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"   />
 <polyline points="981.17,317 1681.17,317" fill="none" stroke="#E2E7EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"   />
@@ -188,6 +184,10 @@
   <text x="4396.88" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">API / local / inference</text>
   <text x="4356.88" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="750" fill="#4A7BC7">★</text>
   <text x="4396.88" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">Potentially free · large account batches</text>
+</g>
+<g id="ravel-stack-legend" pointer-events="none">
+  <line x1="4356.88" y1="263" x2="4383.88" y2="263" stroke="#7195be" stroke-width="3" stroke-opacity="0.76" stroke-dasharray="11 8" stroke-linecap="round"/>
+  <text x="4396.88" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">Ravel execution pipeline</text>
 </g>
 <text x="256.17" y="123.71" font-size="43" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">TERMINUS ECOSYSTEM / ARCHITECTURE</text>
 <text x="256.17" y="161.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#526273">Orchestration in development · target architecture</text>
