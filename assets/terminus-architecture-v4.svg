@@ -179,7 +179,7 @@
 <rect x="2256.17" y="1683" width="310" height="130" rx="13" fill="#FFF1DF" stroke="#D9913C" stroke-width="2" filter="url(#shadow)"/>
 <rect x="2891.17" y="668" width="305" height="160" rx="13" fill="#E6F0FF" stroke="#487DD0" stroke-width="2" filter="url(#shadow)"/>
 <text x="4396.88" y="127.64" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">INFRA</text>
-<g id="execution-star-legend" aria-label="Gold star: API, local execution or inference. Blue star: potentially free access requiring large account batches.">
+<g id="execution-star-legend" aria-label="Gold star: API, local execution or inference. Blue star: potentially free access requiring large account batches. D: deterministic alternative.">
   <text x="4356.88" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="750" fill="#D9A100">★</text>
   <text x="4396.88" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">API / local / inference</text>
   <text x="4356.88" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="750" fill="#4A7BC7">★</text>
@@ -188,6 +188,10 @@
 <g id="ravel-stack-legend" pointer-events="none">
   <line x1="4356.88" y1="263" x2="4383.88" y2="263" stroke="#7195be" stroke-width="3" stroke-opacity="0.76" stroke-dasharray="11 8" stroke-linecap="round"/>
   <text x="4396.88" y="269" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">Ravel execution pipeline</text>
+</g>
+<g id="deterministic-alternative-legend" aria-label="D: Deterministic alternative">
+  <text x="4356.88" y="301" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="750" fill="#506174">D</text>
+  <text x="4396.88" y="299" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="500" fill="#506174">Deterministic alternative</text>
 </g>
 <text x="256.17" y="123.71" font-size="43" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">TERMINUS ECOSYSTEM / ARCHITECTURE</text>
 <text x="256.17" y="161.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#526273">Orchestration in development · target architecture</text>
@@ -379,13 +383,14 @@
 <text x="3154.17" y="450.22" font-size="26" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#E69A35">★</text>
 <text x="846.25" y="759.56" font-size="30" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#E69A35">★</text>
 <text x="3662.62" y="1451.76" font-size="25.6187756147842" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#E69A35">★</text>
-<text x="3514.17" y="704.19" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#4A7BC7">★</text>
+<text x="3514.17" y="704.19" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#D9A100" aria-label="Hermes: API / local / inference">★</text>
 <text x="4524.43" y="660.56" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#4774D2">★</text>
 <text x="3676.92" y="707.04" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Paperclip</text>
 <text x="3676.92" y="749.28" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#172333">Mission management</text>
 <text x="3676.92" y="770.53" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#172333">Tasks · runs</text>
 <text x="3676.92" y="791.78" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#172333">Recovery</text>
 <text x="3590.17" y="1693.55" font-size="15" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#516173">QA</text>
+<text x="1888.17" y="569.13" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#506174" aria-label="Polaris: Deterministic alternative">D</text>
 <text x="1925.17" y="569.13" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#D9A100">★</text>
 <text x="2520.17" y="1979.13" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#D9A100">★</text>
 <text x="2279.17" y="1729.13" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#172433">Prism</text>
