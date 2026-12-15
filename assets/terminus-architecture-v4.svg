@@ -366,6 +366,7 @@
 <text x="149.17" y="444.4" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#E69A35">000</text>
 <text x="219.17" y="445.34" font-size="22" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">OPERATOR</text>
 <text x="3361.17" y="444" font-size="28" font-family="DejaVu Sans, Arial, sans-serif" font-weight="650" fill="#172333">Alfred</text>
+<text x="3814.17" y="444" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="750" fill="#506174" aria-label="Alfred: Deterministic alternative">D</text>
 <text x="3361.17" y="473" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">AI orchestration control plane</text>
 <text x="3361.17" y="493" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#506174">Routing · budgets · missions</text>
 <text x="3361.17" y="537" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="500" fill="#184E3D">Cockpit</text>
