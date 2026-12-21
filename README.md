@@ -66,11 +66,11 @@ Here is a selection of what I'm building.
 <a name="profile-workbench"></a>
 <p><strong>More projects from the workbench</strong></p>
 
-Some of the projects I'm working on, with a few nearing completion:
+<details>
+<summary>Some of the projects I'm working on, with a few nearing completion.</summary>
 
 | Project | Area | What it does |
 | :-- | :-- | :-- |
-| **🎯 Catalyst** | Job search · CRM | Job search and application manager that finds relevant opportunities, evaluates candidate fit, maps companies and hiring teams, tracks recruitment emails, and prepares tailored CVs and cover letters. |
 | **🏛️ Apex** | Prospecting | Prospecting and business intelligence platform designed to identify, qualify, and track commercial opportunities across French private and public markets. Combines company intelligence, public procurement data, explainable opportunity scoring, and evidence-based lead qualification. |
 | **🧬 Ravel** | LLM access · APIs | Turns free-tier LLM services and web chat interfaces into programmable backends. Brings provider adapters, streaming, and conversations together through a common API. |
 | **🔭 Meridian** | Research · Discovery | Recursive research engine that uncovers overlooked sources, explores connected topics, deduplicates findings, and maps research landscapes until saturation. |
@@ -89,6 +89,8 @@ Some of the projects I'm working on, with a few nearing completion:
 | **🎮 Persifleur** | Game development | Game development and reverse engineering laboratory. Studies game mechanics, engines, and system behavior to build original features, modding tools, and reusable components. |
 | **REDACTED** | Market intelligence · Web3 | Market intelligence platform tracking token mindshare, sentiment shifts, and emerging narratives across social platforms and financial news. |
 | **📈 YATTA** | Trading · Automation | Modular trading research toolkit for market analysis, strategy evaluation, backtesting and risk-aware automation. Under development. |
+
+</details>
 
 <a name="profile-terminus"></a>
 
