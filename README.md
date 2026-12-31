@@ -94,11 +94,25 @@ Here is a selection of what I'm building.
 
 <a name="profile-terminus"></a>
 
-According to Sam Altman, the future of AI [orchestration](https://www.anthropic.com/research/building-effective-agents#:~:text=In%20the%20orchestrator%2Dworkers%20workflow%2C%20a%20central%20LLM%20dynamically%20breaks%20down%20tasks) lies in [loops](https://x.com/steipete/status/2078277297791189132) and [graphs](https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph#:~:text=A%20graph%20gives%20you%20a%20concrete%20way%20to%20define%20the%20workflow%20an%20agent%20follows.). So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+<p><strong>Terminus</strong></p>
+
+According to people building the next generation of AI agents, the future of AI [orchestration](https://www.anthropic.com/research/building-effective-agents) lies in [loops](https://x.com/steipete/status/2078277297791189132) and [graphs](https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph).
+
+So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
 
 Rather than building isolated products, the ambition is to create an ecosystem where every new vertical can leverage existing capabilities and contribute new ones in return. Progress in one domain becomes a foundation for innovation in another.
+
+**The first use case for Terminus is Terminus itself.** My priority is for the ecosystem to handle most of its own maintenance, from spotting a regression to verifying a fix across every project it affects.
+
+So I’m the monkey in the loop. I set the direction and make the final call on changes to critical infrastructure, sensitive operations, requests for administrator privileges, or anything involving a healthy fear of consequences.
+
+I also handle the occasional admin task that still requires a mouse and keyboard. Every so often, I remind the agents that production is not a testing environment. I paid for the hardware. If anyone gets to click past *“This action cannot be undone”* and turn it into a very expensive log generator, it should be me.
+
+Ideally, my responsibilities will eventually be limited to setting objectives, approving critical changes and figuring out why everything stopped working at 3 AM.
+
+I’m in the **top 50** on the [GHCommits](https://ghcommits.com/) all-time leaderboard. With that many commits, odds are I’m the one who broke it.
 
 <p align="center">
   <img src="assets/terminus-architecture-v4.svg" alt="Terminus modular ecosystem architecture" width="100%" />
