@@ -98,7 +98,7 @@ Here is a selection of what I'm building.
 
 According to people building the next generation of AI agents, the future of AI [orchestration](https://www.anthropic.com/research/building-effective-agents) lies in [loops](https://x.com/steipete/status/2078277297791189132) and [graphs](https://www.langchain.com/blog/3-years-of-graph-engineering-with-langgraph).
 
-So I'm currently working on **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
+I have more ideas than I have time to build them, and more projects than I could reasonably maintain on my own. So I started building **Terminus**, a modular ecosystem designed to bring research, intelligence, data collection, knowledge management and AI agents together.
 
 The goal is to build a shared technological foundation for developing specialized verticals across data analytics, cybersecurity, OSINT, investigations, market and financial analytics, simulation, creative production and consumer applications; turning reusable capabilities into domain-specific products.
 
